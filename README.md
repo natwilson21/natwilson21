@@ -1,11 +1,9 @@
-- 👋 Hi, I’m Natalia Wilson (@natwilson21)
-- 🎓 Recent Computer Engineering graduate with a Minor in Criminal Justice from Northeastern University
-- 📊 Passionate about data analysis, software development, and autonomous systems research
-- 💻 4+ years of experience with multiple programming languages, frameworks, and full-stack tools
-- 🚀 Skilled in extracting insights, optimizing performance, and supporting mission-critical drone applications
+👋 Hi, I'm Natalia Wilson (@natwilson21)
+
+- 🎓 Computer Engineering graduate with a Minor in Criminal Justice from Northeastern University
+- 🏀 Passionate about sports analytics, basketball, data analysis, and software development
+- 📊 Interested in using Python, statistical modeling, and machine learning to uncover insights and solve problems
+- 💻 Experienced with multiple programming languages, frameworks, and full-stack development tools
+- 🚀 Enjoy building data-driven applications and exploring the intersection of technology and sports
 
 📫 Reach me at natw2191@gmail.com
-<!---
-natwilson21/natwilson21 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
